@@ -54,6 +54,8 @@ development environment for:
 ### Collaboration
 ![Collaboration](assets/img_collab.png)
 
+### Video tutorial
+[![Visual Java Tutorial](https://img.youtube.com/vi/Zokx1bkcQnc/0.jpg)](https://www.youtube.com/watch?v=Zokx1bkcQnc)
 ---
 
 ## Installation
