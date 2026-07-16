@@ -21,6 +21,7 @@ development environment for:
 
 ## Table of Contents
 
+- [Screenshots](#screenshots)
 - [Installation](#installation)
 - [What is JVL?](#what-is-jvl)
 - [Architecture](#architecture)
@@ -30,6 +31,28 @@ development environment for:
 - [Collaboration](#collaboration)
 - [Roadmap](#roadmap)
 - [Requirements](#requirements)
+
+---
+
+## Screenshots
+
+### Home
+![Visual Java Home](assets/img_home.png)
+
+---
+
+### Code Editor
+![Code Editor](assets/img_code.png)
+
+---
+
+### Scene Editor
+![Scene Editor](assets/img_programframe.png)
+
+---
+
+### Collaboration
+![Collaboration](assets/img_collab.png)
 
 ---
 
@@ -249,11 +272,6 @@ and scene edits as they happen, and running the project together.
 - Java 21 (JDK)
 - Windows *(Linux and macOS support planned)*
 
----
-
-Thank you to everyone who has followed Visual Java's development since the very
-first snapshot. 🙌
----
 
 # Visual Java 1.0 (Snapshot)
 
