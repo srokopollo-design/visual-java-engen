@@ -36,11 +36,6 @@ development environment for:
 
 ## Screenshots
 
-### Home
-![Visual Java Home](assets/img_home.png)
-
----
-
 ### Code Editor
 ![Code Editor](assets/img_code.png)
 
